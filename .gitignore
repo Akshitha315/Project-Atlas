@@ -1,9 +1,16 @@
 venv/
+app/venv/
 __pycache__/
 *.pyc
+
 .terraform/
+terraform/.terraform/
+
 *.tfstate
 *.tfstate.*
+
 terraform.tfvars
-.DS_Store
+
 *.pem
+
+.DS_Store
